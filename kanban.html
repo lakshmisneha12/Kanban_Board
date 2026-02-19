@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Enhanced Kanban Board</title>
+    <link rel="stylesheet" href="kanban.css">
+</head>
+<body>
+
+<h1>Enhanced Kanban Board</h1>
+
+<div class="board">
+
+    <div class="column" id="todo">
+        <h2>To Do</h2>
+        <div class="add-task">
+            <input type="text" id="todo-input" placeholder="New task">
+            <button onclick="addTask('todo')">Add</button>
+        </div>
+    </div>
+
+    <div class="column" id="inprogress">
+        <h2>In Progress</h2>
+        <div class="add-task">
+            <input type="text" id="inprogress-input" placeholder="New task">
+            <button onclick="addTask('inprogress')">Add</button>
+        </div>
+    </div>
+
+    <div class="column" id="done">
+        <h2>Done</h2>
+        <div class="add-task">
+            <input type="text" id="done-input" placeholder="New task">
+            <button onclick="addTask('done')">Add</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="kanban.js"></script>
+</body>
+</html>
